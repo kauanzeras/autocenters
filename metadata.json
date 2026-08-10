@@ -1,0 +1,6 @@
+{
+  "name": "Portas Abertas Auto Center",
+  "description": "Website de alta conversão para a oficina mecânica Portas Abertas Auto Center em Itapeva - SP. Agendamento online, serviços, galeria, blog, depoimentos e orçamento rápido.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
